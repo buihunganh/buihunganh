@@ -78,14 +78,9 @@ buihunganh@github:~$ git status
 
 The language mix is calculated from the byte totals reported for public repositories. Repository totals are a snapshot; current activity and repository details are on [GitHub](https://github.com/buihunganh). No streak card is included because there is no reliable first-party streak metric.
 
-<p align="center">
-  <a href="https://github.com/buihunganh">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/buihunganh/buihunganh/output/dist/github-snake-light.svg">
-    <img src="https://raw.githubusercontent.com/buihunganh/buihunganh/output/dist/github-snake.svg" alt="Animated contribution graph showing Bùi Hùng Anh's GitHub activity in the Tokyo Night palette." width="100%">
-    </picture>
-  </a>
-</p>
+### Contribution activity
+
+The native [GitHub contribution calendar](https://github.com/buihunganh) is always available on my profile. A [daily GitHub Actions workflow](https://github.com/buihunganh/buihunganh/actions/workflows/snake.yml) generates Tokyo Night contribution-snake SVGs in light and dark palettes.
 
 ## Leave session
 
