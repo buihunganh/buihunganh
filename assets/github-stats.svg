@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 960 210" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub repository snapshot</title>
+  <desc id="desc">Thirteen public repositories and the most-used languages, aggregated from repository language byte counts.</desc>
+  <style>
+    .panel { fill: #161B22; stroke: #30394A; }
+    .divider { stroke: #30394A; }
+    .text { fill: #C0CAF5; }
+    .muted { fill: #7A849D; }
+    .blue { fill: #7AA2F7; }
+    .purple { fill: #BB9AF7; }
+    .green { fill: #9ECE6A; }
+    .cyan { fill: #7DCFFF; }
+    .pink { fill: #F7768E; }
+    .orange { fill: #E0AF68; }
+    .track { fill: #252D3B; }
+    text { font-family: "JetBrains Mono", "Fira Code", ui-monospace, monospace; }
+    .small { font-size: 13px; }
+    .body { font-size: 16px; }
+    .large { font-size: 42px; font-weight: 700; }
+    .mobile { display: none; }
+    @media (prefers-color-scheme: light) {
+      .panel { fill: #FFFFFF; stroke: #D8DEEA; }
+      .divider { stroke: #E3E7EF; }
+      .text { fill: #34405E; }
+      .muted { fill: #77819A; }
+      .blue { fill: #4169C1; }
+      .purple { fill: #7751B8; }
+      .green { fill: #4B7D26; }
+      .cyan { fill: #287EA6; }
+      .pink { fill: #C54863; }
+      .orange { fill: #9D6B24; }
+      .track { fill: #E8ECF4; }
+    }
+    @media (max-width: 520px) {
+      .desktop { display: none; }
+      .mobile { display: inline; }
+      .small { font-size: 25px; }
+      .body { font-size: 28px; }
+      .large { font-size: 66px; }
+    }
+  </style>
+  <rect class="panel" x="1" y="1" width="958" height="208" rx="14"/>
+  <g class="desktop">
+    <text class="muted small" x="28" y="37">PUBLIC REPOSITORIES</text>
+    <text class="blue large" x="28" y="97">13</text>
+    <text class="muted small" x="28" y="129">13 public repositories</text>
+    <line class="divider" x1="205" y1="25" x2="205" y2="185"/>
+    <text class="text body" x="236" y="42">Most-used languages <tspan class="muted small">/ public repo bytes</tspan></text>
+    <rect class="track" x="236" y="57" width="680" height="13" rx="6"/>
+    <rect class="blue" x="236" y="57" width="172" height="13" rx="6"/>
+    <rect class="purple" x="408" y="57" width="123" height="13"/>
+    <rect class="cyan" x="531" y="57" width="113" height="13"/>
+    <rect class="green" x="644" y="57" width="96" height="13"/>
+    <rect class="orange" x="740" y="57" width="70" height="13"/>
+    <rect class="pink" x="810" y="57" width="106" height="13" rx="6"/>
+    <circle class="blue" cx="244" cy="101" r="4"/>
+    <text class="text small" x="256" y="106">TypeScript 25%</text>
+    <circle class="purple" cx="430" cy="101" r="4"/>
+    <text class="text small" x="442" y="106">CSS 18%</text>
+    <circle class="cyan" cx="562" cy="101" r="4"/>
+    <text class="text small" x="574" y="106">HTML 17%</text>
+    <circle class="green" cx="705" cy="101" r="4"/>
+    <text class="text small" x="717" y="106">JavaScript 14%</text>
+    <circle class="orange" cx="244" cy="139" r="4"/>
+    <text class="text small" x="256" y="144">C# 10%</text>
+    <circle class="pink" cx="360" cy="139" r="4"/>
+    <text class="text small" x="372" y="144">Other languages 16%</text>
+    <text class="muted small" x="236" y="181">Repository totals as of 2026-12-20 · snapshot, not a live counter</text>
+  </g>
+  <g class="mobile">
+    <text class="muted small" x="24" y="44">PUBLIC REPOSITORIES</text>
+    <text class="blue large" x="24" y="111">13</text>
+    <text class="muted small" x="155" y="104">Most-used languages</text>
+    <rect class="track" x="155" y="119" width="775" height="16" rx="8"/>
+    <rect class="blue" x="155" y="119" width="196" height="16" rx="8"/>
+    <rect class="purple" x="351" y="119" width="140" height="16"/>
+    <rect class="cyan" x="491" y="119" width="129" height="16"/>
+    <rect class="green" x="620" y="119" width="109" height="16"/>
+    <rect class="orange" x="729" y="119" width="80" height="16"/>
+    <rect class="pink" x="809" y="119" width="121" height="16" rx="8"/>
+    <text class="text small" x="155" y="169">TS 25% · CSS 18% · HTML 17% · JS 14% · C# 10%</text>
+    <text class="muted small" x="155" y="194">Other 16% · public repo byte totals · 2026-12-20</text>
+  </g>
+</svg>

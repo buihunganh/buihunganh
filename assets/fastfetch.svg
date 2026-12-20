@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 960 350" role="img" aria-labelledby="title desc">
+  <title id="title">Developer fastfetch</title>
+  <desc id="desc">A custom BA terminal mark beside Bùi Hùng Anh's developer focus, tools and current projects.</desc>
+  <style>
+    .panel { fill: #161B22; stroke: #30394A; }
+    .line { stroke: #283143; }
+    .text { fill: #C0CAF5; }
+    .muted { fill: #7A849D; }
+    .blue { fill: #7AA2F7; }
+    .purple { fill: #BB9AF7; }
+    .green { fill: #9ECE6A; }
+    .cyan { fill: #7DCFFF; }
+    text { font-family: "JetBrains Mono", "Fira Code", ui-monospace, monospace; }
+    .label { font-size: 14px; }
+    .value { font-size: 17px; }
+    .mobile { display: none; }
+    @media (prefers-color-scheme: light) {
+      .panel { fill: #FFFFFF; stroke: #D8DEEA; }
+      .line { stroke: #E3E7EF; }
+      .text { fill: #34405E; }
+      .muted { fill: #77819A; }
+      .blue { fill: #4169C1; }
+      .purple { fill: #7751B8; }
+      .green { fill: #4B7D26; }
+      .cyan { fill: #287EA6; }
+    }
+    @media (max-width: 520px) {
+      .desktop { display: none; }
+      .mobile { display: inline; }
+      .label { font-size: 26px; }
+      .value { font-size: 30px; }
+    }
+  </style>
+  <rect class="panel" x="1" y="1" width="958" height="348" rx="14"/>
+  <line class="line" x1="322" y1="25" x2="322" y2="325"/>
+  <g class="desktop">
+    <text class="green" x="55" y="104" font-size="54" font-weight="700">┌─┐</text>
+    <text class="blue" x="55" y="164" font-size="54" font-weight="700">├─┤</text>
+    <text class="purple" x="55" y="224" font-size="54" font-weight="700">└ └</text>
+    <text class="muted label" x="58" y="279">BA / terminal</text>
+
+    <text class="blue label" x="358" y="55">user</text>
+    <text class="text value" x="500" y="55">Bùi Hùng Anh</text>
+    <text class="blue label" x="358" y="101">focus</text>
+    <text class="text value" x="500" y="101">Backend · Automation</text>
+    <text class="text value" x="500" y="126">Web · AI</text>
+    <text class="blue label" x="358" y="172">languages</text>
+    <text class="text value" x="500" y="172">Python · TypeScript · Kotlin</text>
+    <text class="blue label" x="358" y="219">data</text>
+    <text class="text value" x="500" y="219">PostgreSQL · Supabase</text>
+    <text class="blue label" x="358" y="266">working on</text>
+    <text class="green value" x="500" y="266">APIs, workflow tools</text>
+    <text class="green value" x="500" y="291">and Android utilities</text>
+    <text class="purple label" x="358" y="326">buihunganh@github</text>
+    <text class="cyan label" x="770" y="326">tokyo-night</text>
+  </g>
+  <g class="mobile">
+    <text class="green" x="28" y="69" font-size="36" font-weight="700">BA</text>
+    <text class="blue label" x="120" y="68">Bùi Hùng Anh</text>
+    <text class="blue label" x="28" y="117">focus</text>
+    <text class="text value" x="190" y="117">Backend · Automation · Web · AI</text>
+    <text class="blue label" x="28" y="167">languages</text>
+    <text class="text value" x="190" y="167">Python · TypeScript · Kotlin</text>
+    <text class="blue label" x="28" y="217">data</text>
+    <text class="text value" x="190" y="217">PostgreSQL · Supabase</text>
+    <text class="blue label" x="28" y="267">projects</text>
+    <text class="green value" x="190" y="267">APIs · workflows · Android</text>
+    <text class="purple label" x="28" y="322">buihunganh@github</text>
+    <text class="cyan label" x="670" y="322">tokyo-night</text>
+  </g>
+</svg>

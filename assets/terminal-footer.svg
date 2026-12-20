@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 960 170" role="img" aria-labelledby="title desc">
+  <title id="title">Session closed</title>
+  <desc id="desc">Thanks for visiting. The terminal connection is closed.</desc>
+  <style>
+    .panel { fill: #161B22; stroke: #30394A; }
+    .text { fill: #C0CAF5; }
+    .blue { fill: #7AA2F7; }
+    .green { fill: #9ECE6A; }
+    .muted { fill: #7A849D; }
+    text { font-family: "JetBrains Mono", "Fira Code", ui-monospace, monospace; }
+    .prompt { font-size: 18px; }
+    .body { font-size: 19px; }
+    .mobile { display: none; }
+    @media (prefers-color-scheme: light) {
+      .panel { fill: #FFFFFF; stroke: #D8DEEA; }
+      .text { fill: #34405E; }
+      .blue { fill: #4169C1; }
+      .green { fill: #4B7D26; }
+      .muted { fill: #77819A; }
+    }
+    @media (max-width: 520px) {
+      .desktop { display: none; }
+      .mobile { display: inline; }
+      .prompt { font-size: 32px; }
+      .body { font-size: 34px; }
+    }
+  </style>
+  <rect class="panel" x="1" y="1" width="958" height="168" rx="14"/>
+  <g class="desktop">
+    <text class="blue prompt" x="28" y="50">buihunganh@github:~$ exit</text>
+    <text class="green body" x="28" y="89">Thanks for visiting.</text>
+    <text class="muted prompt" x="28" y="126">Connection closed.</text>
+    <rect class="blue" x="282" y="108" width="9" height="22" rx="1">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g class="mobile">
+    <text class="blue prompt" x="28" y="50">buihunganh@github:~$ exit</text>
+    <text class="green body" x="28" y="92">Thanks for visiting.</text>
+    <text class="muted prompt" x="28" y="133">Connection closed.</text>
+  </g>
+</svg>

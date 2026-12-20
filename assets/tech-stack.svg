@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 960 390" role="img" aria-labelledby="title desc">
+  <title id="title">Technology stack</title>
+  <desc id="desc">Languages, backend, database, frontend and developer tools, each shown as a terminal-style row.</desc>
+  <style>
+    .panel { fill: #161B22; stroke: #30394A; }
+    .row { fill: #1A2230; stroke: #283143; }
+    .text { fill: #C0CAF5; }
+    .muted { fill: #7A849D; }
+    .blue { fill: #7AA2F7; }
+    .purple { fill: #BB9AF7; }
+    .green { fill: #9ECE6A; }
+    .cyan { fill: #7DCFFF; }
+    .tile { fill: #222C3D; }
+    .tileText { fill: #7AA2F7; font-size: 10px; font-weight: 700; }
+    text { font-family: "JetBrains Mono", "Fira Code", ui-monospace, monospace; }
+    .label { font-size: 15px; }
+    .value { font-size: 18px; }
+    .mobile { display: none; }
+    @media (prefers-color-scheme: light) {
+      .panel { fill: #FFFFFF; stroke: #D8DEEA; }
+      .row { fill: #F6F8FC; stroke: #E3E7EF; }
+      .text { fill: #34405E; }
+      .muted { fill: #77819A; }
+      .blue { fill: #4169C1; }
+      .purple { fill: #7751B8; }
+      .green { fill: #4B7D26; }
+      .cyan { fill: #287EA6; }
+      .tile { fill: #EDF1F8; }
+      .tileText { fill: #4169C1; }
+    }
+    @media (max-width: 520px) {
+      .desktop { display: none; }
+      .mobile { display: inline; }
+      .label { font-size: 26px; }
+      .value { font-size: 30px; }
+    }
+  </style>
+  <rect class="panel" x="1" y="1" width="958" height="388" rx="14"/>
+  <g class="desktop">
+    <rect class="row" x="18" y="18" width="924" height="61" rx="9"/>
+    <rect class="row" x="18" y="91" width="924" height="61" rx="9"/>
+    <rect class="row" x="18" y="164" width="924" height="61" rx="9"/>
+    <rect class="row" x="18" y="237" width="924" height="61" rx="9"/>
+    <rect class="row" x="18" y="310" width="924" height="61" rx="9"/>
+    <text class="blue label" x="36" y="55">[languages]</text>
+    <g class="value">
+      <rect class="tile" x="240" y="35" width="26" height="26" rx="6"/><text class="tileText" x="253" y="52" text-anchor="middle">Py</text><text class="text" x="274" y="54">Python</text>
+      <rect class="tile" x="346" y="35" width="26" height="26" rx="6"/><text class="tileText" x="359" y="52" text-anchor="middle">TS</text><text class="text" x="380" y="54">TypeScript</text>
+      <rect class="tile" x="507" y="35" width="26" height="26" rx="6"/><text class="tileText" x="520" y="52" text-anchor="middle">JS</text><text class="text" x="541" y="54">JavaScript</text>
+      <rect class="tile" x="665" y="35" width="26" height="26" rx="6"/><text class="tileText" x="678" y="52" text-anchor="middle">Kt</text><text class="text" x="699" y="54">Kotlin</text>
+      <rect class="tile" x="773" y="35" width="26" height="26" rx="6"/><text class="tileText" x="786" y="52" text-anchor="middle">C+</text><text class="text" x="807" y="54">C++</text>
+      <rect class="tile" x="864" y="35" width="26" height="26" rx="6"/><text class="tileText" x="877" y="52" text-anchor="middle">C#</text><text class="text" x="898" y="54">C#</text>
+    </g>
+    <text class="purple label" x="36" y="128">[backend]</text>
+    <g class="value">
+      <rect class="tile" x="240" y="108" width="26" height="26" rx="6"/><text class="tileText" x="253" y="125" text-anchor="middle">API</text><text class="text" x="274" y="127">FastAPI</text>
+      <rect class="tile" x="372" y="108" width="26" height="26" rx="6"/><text class="tileText" x="385" y="125" text-anchor="middle">R</text><text class="text" x="406" y="127">REST API</text>
+    </g>
+    <text class="green label" x="36" y="201">[database]</text>
+    <g class="value">
+      <rect class="tile" x="240" y="181" width="26" height="26" rx="6"/><text class="tileText" x="253" y="198" text-anchor="middle">Pg</text><text class="text" x="274" y="200">PostgreSQL</text>
+      <rect class="tile" x="420" y="181" width="26" height="26" rx="6"/><text class="tileText" x="433" y="198" text-anchor="middle">S</text><text class="text" x="454" y="200">Supabase</text>
+    </g>
+    <text class="cyan label" x="36" y="274">[frontend]</text>
+    <g class="value">
+      <rect class="tile" x="240" y="254" width="26" height="26" rx="6"/><text class="tileText" x="253" y="271" text-anchor="middle">H</text><text class="text" x="274" y="273">HTML</text>
+      <rect class="tile" x="354" y="254" width="26" height="26" rx="6"/><text class="tileText" x="367" y="271" text-anchor="middle">C</text><text class="text" x="388" y="273">CSS</text>
+      <rect class="tile" x="450" y="254" width="26" height="26" rx="6"/><text class="tileText" x="463" y="271" text-anchor="middle">TS</text><text class="text" x="484" y="273">TypeScript</text>
+      <rect class="tile" x="645" y="254" width="26" height="26" rx="6"/><text class="tileText" x="658" y="271" text-anchor="middle">V</text><text class="text" x="679" y="273">Vite</text>
+    </g>
+    <text class="blue label" x="36" y="347">[tools]</text>
+    <g class="value">
+      <rect class="tile" x="240" y="327" width="26" height="26" rx="6"/><text class="tileText" x="253" y="344" text-anchor="middle">G</text><text class="text" x="274" y="346">Git</text>
+      <rect class="tile" x="340" y="327" width="26" height="26" rx="6"/><text class="tileText" x="353" y="344" text-anchor="middle">GH</text><text class="text" x="374" y="346">GitHub</text>
+      <rect class="tile" x="478" y="327" width="26" height="26" rx="6"/><text class="tileText" x="491" y="344" text-anchor="middle">VS</text><text class="text" x="512" y="346">VS Code</text>
+      <rect class="tile" x="632" y="327" width="26" height="26" rx="6"/><text class="tileText" x="645" y="344" text-anchor="middle">A</text><text class="text" x="666" y="346">Android Studio</text>
+    </g>
+  </g>
+  <g class="mobile">
+    <text class="blue label" x="28" y="49">[languages]</text>
+    <text class="text value" x="28" y="80">Python · TypeScript · JavaScript</text>
+    <text class="text value" x="28" y="110">Kotlin · C++ · C#</text>
+    <text class="purple label" x="28" y="151">[backend]</text>
+    <text class="text value" x="250" y="151">FastAPI · REST API</text>
+    <text class="green label" x="28" y="198">[database]</text>
+    <text class="text value" x="250" y="198">PostgreSQL · Supabase</text>
+    <text class="cyan label" x="28" y="245">[frontend]</text>
+    <text class="text value" x="250" y="245">HTML · CSS · TS · Vite</text>
+    <text class="blue label" x="28" y="292">[tools]</text>
+    <text class="text value" x="250" y="292">Git · GitHub · VS Code</text>
+    <text class="text value" x="250" y="324">Android Studio</text>
+  </g>
+</svg>

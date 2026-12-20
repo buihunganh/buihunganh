@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal introduction</title>
+  <desc id="desc">A Tokyo Night terminal window running whoami and fastfetch.</desc>
+  <style>
+    :root { color-scheme: dark light; }
+    .window { fill: #161B22; stroke: #30394A; }
+    .bar { fill: #1C2330; }
+    .muted { fill: #565F73; }
+    .text { fill: #C0CAF5; }
+    .blue { fill: #7AA2F7; }
+    .green { fill: #9ECE6A; }
+    .purple { fill: #BB9AF7; }
+    .cursor { fill: #7DCFFF; }
+    @media (prefers-color-scheme: light) {
+      .window { fill: #FFFFFF; stroke: #D8DEEA; }
+      .bar { fill: #F1F4F9; }
+      .muted { fill: #77819A; }
+      .text { fill: #34405E; }
+      .blue { fill: #4169C1; }
+      .green { fill: #4B7D26; }
+      .purple { fill: #7751B8; }
+      .cursor { fill: #287EA6; }
+    }
+    text { font-family: "JetBrains Mono", "Fira Code", ui-monospace, monospace; }
+    .prompt { font-size: 19px; }
+    .output { font-size: 25px; font-weight: 600; }
+    .label { font-size: 14px; }
+    .mobile { display: none; }
+    @media (max-width: 520px) {
+      .desktop { display: none; }
+      .mobile { display: inline; }
+      .prompt { font-size: 32px; }
+      .output { font-size: 38px; }
+      .label { font-size: 24px; }
+    }
+  </style>
+  <rect class="window" x="1" y="1" width="958" height="248" rx="14"/>
+  <path class="bar" d="M15 1h930a14 14 0 0 1 14 14v31H1V15A14 14 0 0 1 15 1Z"/>
+  <circle cx="25" cy="24" r="5" fill="#F7768E"/>
+  <circle cx="44" cy="24" r="5" fill="#E0AF68"/>
+  <circle cx="63" cy="24" r="5" fill="#9ECE6A"/>
+  <text class="muted label" x="480" y="29" text-anchor="middle">buihunganh@github: ~</text>
+
+  <g class="desktop">
+    <text class="blue prompt" x="30" y="91">buihunganh@github</text>
+    <text class="muted prompt" x="255" y="91">:</text>
+    <text class="purple prompt" x="270" y="91">~</text>
+    <text class="text prompt" x="289" y="91">$ whoami</text>
+    <text class="green output" x="30" y="128">Bùi Hùng Anh</text>
+
+    <text class="blue prompt" x="30" y="177">buihunganh@github</text>
+    <text class="muted prompt" x="255" y="177">:</text>
+    <text class="purple prompt" x="270" y="177">~</text>
+    <text class="text prompt" x="289" y="177">$ fastfetch</text>
+    <rect class="cursor" x="425" y="157" width="10" height="23" rx="1">
+      <animate attributeName="x" values="289;305;321;337;353;369;385;401;425" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+    <text class="muted label" x="30" y="220">session: personal profile · theme: tokyo-night</text>
+  </g>
+
+  <g class="mobile">
+    <text class="blue prompt" x="28" y="91">buihunganh@github:~$ whoami</text>
+    <text class="green output" x="28" y="137">Bùi Hùng Anh</text>
+    <text class="blue prompt" x="28" y="190">buihunganh@github:~$ fastfetch</text>
+    <rect class="cursor" x="615" y="171" width="12" height="32" rx="1">
+      <animate attributeName="x" values="28;110;192;274;356;438;520;615" dur="2.8s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+    <text class="muted label" x="28" y="224">tokyo-night / profile session</text>
+  </g>
+</svg>
